@@ -19,3 +19,9 @@ Submit [the primary XML sitemap](https://veeso.gr/sitemap.xml) in Google Search 
 Visitors can browse the [Greek site map](https://veeso.gr/sitemap.html) by topic. The same canonical pages appear in the [text directory](https://veeso.gr/llms.txt). On service pages, the structured breadcrumb should match the breadcrumb visitors see.
 
 After a release, use URL Inspection on an updated service page. Check that Google can fetch the page and that the selected canonical is the intended HTTPS address. Compare page and query performance over equivalent periods, and allow time for Google to recrawl the updated content.
+
+## Check mobile layout stability
+
+In Chrome DevTools, set the viewport to 344 × 812 pixels, disable the browser cache and select a slow network. Start a Performance recording, reload the energy certificate page (`/energeiaka-pistopoiitika/`) and scroll to the footer while the Inter font is still downloading.
+
+Watch the footer links as the font request finishes. They should stay in place. In the recording, check the Layout shifts track at the time the font arrived. Repeat at 360 pixels wide and with a warm cache.
