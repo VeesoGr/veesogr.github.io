@@ -11,3 +11,11 @@ Veeso uses the Google Analytics 4 measurement ID `G-GX6016KEZ3`. To check what y
 3. Visit another page. The saved choice allows one page view for the new page. To withdraw consent, reopen the footer settings and choose **Απόρριψη**. On the next navigation, no Google Analytics requests should appear.
 
 The preview build and local copies do not send page views to this property.
+
+## Search discovery
+
+Submit [the primary XML sitemap](https://veeso.gr/sitemap.xml) in Google Search Console for the `veeso.gr` domain property. It lists canonical pages that are eligible for indexing. Older WordPress sitemap URLs continue to work for crawlers that already know them. A `lastmod` date records a substantive change to that page.
+
+Visitors can browse the [Greek site map](https://veeso.gr/sitemap.html) by topic. The same canonical pages appear in the [text directory](https://veeso.gr/llms.txt). On service pages, the structured breadcrumb should match the breadcrumb visitors see.
+
+After a release, use URL Inspection on an updated service page. Check that Google can fetch the page and that the selected canonical is the intended HTTPS address. Compare page and query performance over equivalent periods, and allow time for Google to recrawl the updated content.
