@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; frame-src https://www.google.com; form-action mailto:; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; style-src 'self'; script-src 'self' https://www.googletagmanager.com; connect-src https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com; frame-src https://www.google.com; form-action mailto:; base-uri 'none'">
+<script data-cfasync="false" src="/assets/analytics.js?v=0da8b0b9e212" defer></script>
 <meta name="robots" content="index, follow">
 <title>Privacy Policy | Veeso</title>
 <meta name="description" content="This is the Cookie Policy for Veeso, accessible from www.veeso.gr">
@@ -15,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://veeso.gr/privacy-policy/">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/archive.css?v=8e2a007d0a0a">
+<link rel="stylesheet" href="/assets/archive.css?v=43ddcec823b7">
 <link rel="stylesheet" href="/assets/original-layout.css?v=ddb41db515f1">
 
 <script src="/assets/archive.js" defer></script>
@@ -60,8 +61,7 @@ You can prevent the setting of cookies by adjusting the settings on your browser
 
 In some special cases we also use cookies provided by trusted third parties. The following section details which third party cookies you might encounter through this site.
 <ul>
-    <li>This site uses Google Analytics which is one of the most widespread and trusted analytics solution on the web for helping us to understand how you use the site and ways that we can improve your experience. These cookies may track things such as how long you spend on the site and the pages that you visit so we can continue to produce engaging content.For more information on Google Analytics cookies, see the official Google Analytics page.</li>
-    <li>Third party analytics are used to track and measure usage of this site so that we can continue to produce engaging content. These cookies may track things such as how long you spend on the site or pages you visit which helps us to understand how we can improve the site for you.</li>
+    <li>Google Analytics is optional. If you accept analytics cookies, Google receives information about the pages you visit on veeso.gr. Choose «Απόρριψη» to browse without Google Analytics. You can change your choice at any time under «Ρυθμίσεις cookies» in the footer. This browser stores your preference locally.</li>
 </ul>
 <strong>More Information</strong>
 
@@ -165,6 +165,17 @@ However if you are still looking for more information then you can contact us th
     <li>Σαβ 11:30 - 13:00,</li>
     <li>Κυρ - Κλειστά</li>
 </ul>
-</div></div></div><div class="footer-meta"><p>© 2022 Veeso, All Rights Reserved | <a href="/privacy-policy/">Privacy Policy</a></p></div></footer>
+</div></div></div><div class="footer-meta"><p>© 2022 Veeso, All Rights Reserved | <a href="/privacy-policy/">Privacy Policy</a></p>
+<button type="button" id="analytics-settings" aria-controls="analytics-panel" aria-expanded="false" hidden>Ρυθμίσεις cookies</button>
+</div></footer>
+<section id="analytics-panel" aria-labelledby="analytics-title" hidden>
+    <h2 id="analytics-title">Στατιστικά επισκεψιμότητας</h2>
+    <p>Μας επιτρέπετε να χρησιμοποιήσουμε cookies του Google Analytics για να μετράμε την επισκεψιμότητα; Μπορείτε να αλλάξετε την επιλογή σας ανά πάσα στιγμή από τις ρυθμίσεις cookies.</p>
+    <a href="/privacy-policy/">Πολιτική cookies</a>
+    <div class="analytics-actions">
+        <button type="button" id="analytics-accept">Αποδοχή</button>
+        <button type="button" id="analytics-decline">Απόρριψη</button>
+    </div>
+</section>
 </body>
 </html>

@@ -1,0 +1,13 @@
+# Veeso website
+
+This repository publishes the static pages for [veeso.gr](https://veeso.gr/).
+
+## Check Google Analytics on the live site
+
+Veeso uses the Google Analytics 4 measurement ID `G-GX6016KEZ3`. To check what your browser sends, open its Network panel in a fresh private window before visiting the site.
+
+1. Open the homepage and choose **Απόρριψη** (decline). Open another page. The browser should make no Google Analytics requests.
+2. Choose **Ρυθμίσεις cookies** (cookie settings) in the footer, then **Αποδοχή** (accept). Look for `gtag/js` and a `g/collect` request. The page-view request should contain `tid=G-GX6016KEZ3` and `en=page_view`.
+3. Visit another page. The saved choice allows one page view for the new page. To withdraw consent, reopen the footer settings and choose **Απόρριψη**. On the next navigation, no Google Analytics requests should appear.
+
+The preview build and local copies do not send page views to this property.
