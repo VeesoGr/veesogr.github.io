@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; frame-src https://www.google.com; form-action mailto:; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; style-src 'self'; script-src 'self' https://www.googletagmanager.com; connect-src https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com; frame-src https://www.google.com; form-action mailto:; base-uri 'none'">
+<script data-cfasync="false" src="/assets/analytics.js?v=0da8b0b9e212" defer></script>
 <meta name="robots" content="index, follow">
 <title>Εξοικονόμηση κατ’ οίκον | Ένταξη του χώρου σας στο ευρωπαϊκό πρόγραμμα</title>
 <meta name="description" content="Το γραφείο μας αναλαμβάνει την ένταξη του χώρου σας στο ευρωπαϊκό πρόγραμμα εξοικονόμηση κατ’ οίκον, με στόχο την ενεργειακή αναβάθμιση του ακινήτου">
@@ -15,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://veeso.gr/exoikonomisi-katoikon/">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/archive.css?v=8e2a007d0a0a">
+<link rel="stylesheet" href="/assets/archive.css?v=43ddcec823b7">
 <link rel="stylesheet" href="/assets/original-layout.css?v=ddb41db515f1">
 
 <script src="/assets/archive.js" defer></script>
@@ -146,6 +147,17 @@
     <li>Σαβ 11:30 - 13:00,</li>
     <li>Κυρ - Κλειστά</li>
 </ul>
-</div></div></div><div class="footer-meta"><p>© 2022 Veeso, All Rights Reserved | <a href="/privacy-policy/">Privacy Policy</a></p></div></footer>
+</div></div></div><div class="footer-meta"><p>© 2022 Veeso, All Rights Reserved | <a href="/privacy-policy/">Privacy Policy</a></p>
+<button type="button" id="analytics-settings" aria-controls="analytics-panel" aria-expanded="false" hidden>Ρυθμίσεις cookies</button>
+</div></footer>
+<section id="analytics-panel" aria-labelledby="analytics-title" hidden>
+    <h2 id="analytics-title">Στατιστικά επισκεψιμότητας</h2>
+    <p>Μας επιτρέπετε να χρησιμοποιήσουμε cookies του Google Analytics για να μετράμε την επισκεψιμότητα; Μπορείτε να αλλάξετε την επιλογή σας ανά πάσα στιγμή από τις ρυθμίσεις cookies.</p>
+    <a href="/privacy-policy/">Πολιτική cookies</a>
+    <div class="analytics-actions">
+        <button type="button" id="analytics-accept">Αποδοχή</button>
+        <button type="button" id="analytics-decline">Απόρριψη</button>
+    </div>
+</section>
 </body>
 </html>

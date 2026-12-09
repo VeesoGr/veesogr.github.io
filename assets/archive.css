@@ -1062,3 +1062,42 @@ iframe {
     columns: 1;
   }
 }
+
+#analytics-settings {
+  align-self: center;
+  background: none;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  text-decoration: underline;
+}
+
+#analytics-panel {
+  position: fixed;
+  z-index: 1000;
+  inset: auto 1rem 1rem;
+  max-width: 28rem;
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+  padding: 1.1rem 1.25rem;
+  background: #fff;
+  color: #152b45;
+  border: 1px solid #586a80;
+  border-radius: .5rem;
+  box-shadow: 0 .25rem 1rem rgb(0 0 0 / 16%);
+}
+
+#analytics-panel h2 { margin: 0; font-size: 1.15rem; }
+#analytics-panel p { margin: .6rem 0; }
+#analytics-panel a { color: #173f68; text-decoration: underline; }
+.analytics-actions { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: .75rem; }
+.analytics-actions button {
+  padding: .45rem .9rem;
+  border: 1px solid #173f68;
+  border-radius: .25rem;
+  background: #fff;
+  color: #173f68;
+  font: inherit;
+  cursor: pointer;
+}
